@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posts | Social Network</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- <div class="toast-messages">
+    <div class="toast toast-success">
+      Successfully logged in
+    </div>
+  </div> -->
+
+  <header class="topbar">
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Posts</a>
+      <a href="people.html" class="nav-link">People</a>
+      <a href="profile.html" class="nav-link">Profile</a>
+      <a href="notifications.html" class="nav-link">Notifications 23</a>
+      <a href="login.html" class="nav-link">Login / Register</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <form class="search-form">
+      <input type="text" class="search-input" placeholder="Search posts..." name="q">
+      <input type="submit" class="search-btn" value="Search">
+    </form>
+
+    <div class="post-row">
+      <a href="post-detail.html" class="post-thumb">
+        <img src="img/image.jpg" alt="post media">
+         <!-- <video src="video.mp4"></video> -->
+      </a>
+      <div class="post-info">
+        <p class="post-desc">Building a clean API using FastAPI and comparing it with Django REST.</p>
+        <a href="profile.html" class="post-user">@armin_dev</a>
+        <span class="post-date">2 days ago</span>
+      </div>
+    </div>
+
+    <div class="post-row">
+      <a href="post-detail.html" class="post-thumb">
+        <img src="img/image.jpg" alt="post media">
+      </a>
+      <div class="post-info">
+        <p class="post-desc">Simple tricks to customize your GNOME desktop environment.</p>
+        <a href="profile.html" class="post-user">@linuxcraft</a>
+        <span class="post-date">1 week ago</span>
+      </div>
+    </div>
+
+    <div class="post-row">
+      <a href="post-detail.html" class="post-thumb">
+        <img src="img/image.jpg" alt="post media" />
+      </a>
+      <div class="post-info">
+        <p class="post-desc">Designing a minimal and calming UI for modern web apps.</p>
+        <a href="profile.html" class="post-user">@nightux</a>
+        <span class="post-date">3 days ago</span>
+      </div>
+    </div>
+
+    <div class="pagination">
+      <a href="#" class="page-link">Previous</a>
+      <a href="#" class="page-number">1</a>
+      <a href="#" class="page-number active">2</a>
+      <a href="#" class="page-number">3</a>
+      <a href="#" class="page-link">Next</a>
+    </div>
+
+    <div class="empty-state">Nothing to show</div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

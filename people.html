@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>People | Social Network</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Posts</a>
+      <a href="people.html" class="nav-link active">People</a>
+      <a href="profile.html" class="nav-link">Profile</a>
+      <a href="profile.html" class="nav-link">Notifications 23</a>
+      <a href="login.html" class="nav-link">Login / Register</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <form class="search-form">
+      <input type="text" class="search-input" placeholder="Search people..." name="q">
+      <input type="submit" class="search-btn" value="Search">
+    </form>
+
+    <div class="user-row">
+      <a class="avatar">
+        <img src="img/image.jpg" alt="profile image">
+      </a>
+      <div class="user-info">
+        <a href="profile.html" class="user-username">@armin_dev</a>
+        <span class="user-email">armin@example.com</span>
+        <p class="user-bio">Backend developer focused on Python, FastAPI, and clean deployment workflows.</p>
+      </div>
+    </div>
+
+    <div class="user-row">
+      <a class="avatar">
+        <img src="img/image.jpg" alt="profile image">
+      </a>
+      <div class="user-info">
+        <a href="profile.html" class="user-username">@linuxcraft</a>
+        <span class="user-email">linuxcraft@example.com</span>
+        <p class="user-bio">Linux enthusiast sharing tips on GNOME customization and lightweight setups.</p>
+      </div>
+    </div>
+
+    <div class="user-row">
+      <a class="avatar">
+        <img src="img/image.jpg" alt="profile image">
+      </a>
+      <div class="user-info">
+        <a href="profile.html" class="user-username">@nightux</a>
+        <span class="user-email">nightux@example.com</span>
+        <p class="user-bio">UI/UX designer creating minimal, calm, and modern interfaces for web apps.</p>
+      </div>
+    </div>
+
+    <div class="pagination">
+      <a href="#" class="page-link">Previous</a>
+      <a href="#" class="page-number">1</a>
+      <a href="#" class="page-number active">2</a>
+      <a href="#" class="page-number">3</a>
+      <a href="#" class="page-link">Next</a>
+    </div>
+
+    <div class="empty-state">Nothing to show</div>
+  </main>
+</body>
+</html>

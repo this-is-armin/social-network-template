@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post Detail | Social Network</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Posts</a>
+      <a href="people.html" class="nav-link">People</a>
+      <a href="profile.html" class="nav-link">Profile</a>
+      <a href="notifications.html" class="nav-link">Notifications 23</a>
+      <a href="login.html" class="nav-link">Login / Register</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <div class="post-detail-box">
+      <img src="img/image.jpg" class="post-preview" alt="post preview">
+      <!-- <video src="video.mp4" class="post-preview" controls></video> -->
+
+      <h2 class="post-title">Building a Clean API with FastAPI</h2>
+
+      <div class="post-meta">
+        <a href="profile.html" class="post-author">@armin_dev</a>
+        <span class="post-date">• Published 6 days ago</span>
+      </div>
+
+      <div class="post-actions">
+        <a href="#" class="post-action-link">Like</a>
+        <span class="divider-dot">•</span>
+        <a href="edit-post.html" class="post-action-link">Edit</a>
+        <span class="divider-dot">•</span>
+        <a href="#" class="post-action-link delete">Delete</a>
+      </div>
+
+      <p class="post-full-desc">
+        In this post, we explore how to build a clean, modern API using
+        FastAPI. We compare it with Django REST Framework, discuss performance
+        differences, and walk through a real-world example of structuring your
+        backend for clarity and maintainability.
+        <br><br>
+        You’ll learn how to create endpoints, handle validation, structure
+        your project, and deploy it in a clean and scalable way.
+      </p>
+
+      <hr class="divider">
+
+      <form class="comment-form">
+        <textarea class="comment-input" placeholder="Write a comment..."></textarea>
+        <button type="submit" class="comment-btn">Post</button>
+      </form>
+
+      <div class="comments-section">
+        <h3 class="comments-title">Comments</h3>
+
+        <div class="comment-item">
+          <span class="comment-author">@linuxcraft</span>
+          <p class="comment-text">Great explanation. FastAPI feels so clean!</p>
+        </div>
+
+        <div class="comment-item">
+          <span class="comment-author">@nightux</span>
+          <p class="comment-text">The minimal structure you showed was perfect.</p>
+        </div>
+
+        <div class="comment-item">
+          <span class="comment-author">@backend_guy</span>
+          <p class="comment-text">Please make a post about authentication next.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

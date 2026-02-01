@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | Social Network</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Posts</a>
+      <a href="people.html" class="nav-link">People</a>
+      <a href="profile.html" class="nav-link active">Profile</a>
+      <a href="notifications.html" class="nav-link">Notifications 23</a>
+      <a href="login.html" class="nav-link">Login / Register</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <div class="profile-header">
+      <div class="profile-left">
+        <img src="img/image.jpg" class="profile-photo" alt="profile image">
+      </div>
+
+      <div class="profile-right">
+        <h2 class="profile-username">@armin_dev</h2>
+        <span class="profile-email">armin@example.com</span>
+        <span class="profile-name">Armin Dev</span>
+
+        <div class="follow-box">
+          <a href="#" class="follow-btn">Follow</a>
+          <!-- <a href="#" class="follow-btn unfollow">Unfollow</a> -->
+      </div>
+
+        <p class="profile-bio">Backend developer focused on Python, FastAPI, and clean deployment workflows. Passionate about minimal UI and calm design.</p>
+
+        <div class="profile-actions">
+          <a href="upload-post.html" class="action-link">Upload Post</a>
+          <span class="divider-dot">•</span>
+          <a href="edit-account.html" class="action-link">Edit Account</a>
+          <span class="divider-dot">•</span>
+          <a href="delete-account.html" class="action-link delete">Delete Account</a>
+          <span class="divider-dot">•</span>
+          <a href="followers.html" class="action-link">Followers (32)</a>
+          <span class="divider-dot">•</span>
+          <a href="following.html" class="action-link">Following (443)</a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <h3 class="section-title">Uploaded Posts</h3>
+
+    <div class="post-row">
+      <a href="post-detail.html" class="post-thumb">
+        <img src="img/image.jpg" alt="post media">
+        <!-- <video src="video.mp4" controls></video> -->
+      </a>
+      <div class="post-info">
+        <p class="post-desc">Building a clean API using FastAPI.</p>
+        <span class="post-date">2 days ago</span>
+      </div>
+    </div>
+
+    <div class="post-row">
+      <a href="post-detail.html" class="post-thumb">
+        <img src="img/image.jpg" alt="post media" />
+      </a>
+      <div class="post-info">
+        <p class="post-desc">Deploying Django on a Linux server.</p>
+        <span class="post-date">1 week ago</span>
+      </div>
+    </div>
+
+    <div class="pagination">
+      <a href="#" class="page-link">Previous</a>
+      <a href="#" class="page-number">1</a>
+      <a href="#" class="page-number active">2</a>
+      <a href="#" class="page-number">3</a>
+      <a href="#" class="page-link">Next</a>
+    </div>
+
+    <div class="empty-state">Nothing to show</div>
+  </main>
+</body>
+</html>
